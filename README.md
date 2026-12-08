@@ -11,7 +11,7 @@ here is code, and the stores stay the only place an app updates from.
   "schema": 1,
   "updated": "2026-12-07T00:00:00Z",
   "apps": {
-    "chrome": { "version": "0.3.1" },
+    "chrome": { "version": "0.4.0" },
     "firefox": { "version": null },
     "android": { "version": null },
     "ios": { "version": null }
