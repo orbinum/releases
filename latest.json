@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "updated": "2026-12-07T00:00:00Z",
+  "apps": {
+    "chrome": { "version": "0.3.1" },
+    "firefox": { "version": null },
+    "android": { "version": null },
+    "ios": { "version": null }
+  }
+}
