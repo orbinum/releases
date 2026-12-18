@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T03:06:20Z",
+  "updated": "2026-12-18T04:05:42Z",
   "apps": {
     "chrome": {
-      "version": "0.5.1"
+      "version": "0.5.2"
     },
     "firefox": {
       "version": null
     },
     "android": {
-      "version": "0.5.1"
+      "version": "0.5.2"
     },
     "ios": {
       "version": null
